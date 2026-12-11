@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buku Tamu Blockchain</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+</head>
+<body>
+  <main class="wadah">
+    <h1>Buku Tamu Blockchain</h1>
+    <p class="subjudul">Tulis pesan Anda. Tersimpan permanen di blockchain dan tidak bisa diubah.</p>
+
+    <div class="dompet">
+      <button id="btnRabby" class="rabby">🐰 Hubungkan Rabby Wallet</button>
+      <button id="btnMetamask" class="metamask">🦊 Hubungkan MetaMask</button>
+    </div>
+    <p id="infoAkun" class="info-akun"></p>
+
+    <section class="form">
+      <input type="text" id="inputNama" placeholder="Nama Anda" maxlength="30">
+      <textarea id="inputIsi" placeholder="Tulis pesan Anda di sini..." maxlength="200" rows="3"></textarea>
+      <button id="btnKirim" class="kirim" disabled>Kirim Pesan</button>
+    </section>
+
+    <h2 class="judul-daftar">Daftar Tamu</h2>
+    <div id="daftarPesan"></div>
+    <p id="kosong" class="redup tengah" hidden>Belum ada tamu. Jadilah yang pertama!</p>
+
+    <div id="pesan" class="pesan">Silakan hubungkan dompet Anda untuk memulai.</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
